@@ -15,4 +15,10 @@ The application homepage is an intelligence workspace, not a marketing landing p
 - Other modules remain explicitly planned until their workflows are implemented.
 - Example records are fictional/demo data, not verified academic records or current news.
 
-The frontend is static HTML, CSS and JavaScript with no backend or dependencies. Serve the repository root with `python -m http.server 8000` and open http://localhost:8000 after the frontend files have been added. No credentials or personal user data belong in this repository.
+The frontend is static HTML, CSS and JavaScript with no backend or dependencies. Serve the repository root with `python -m http.server 8000` and open http://localhost:8000 No credentials or personal user data belong in this repository.
+
+## Verification
+
+Run `node tests/smoke.cjs` for dependency-free render and state-transition smoke tests. These use a minimal DOM stub and do not replace browser, accessibility or screenshot testing.
+
+The wave is a standalone SVG interpretation of the approved artwork, not a photorealistic reproduction. Search, filters, map, comparison, and local saved records are implemented for the faculty demo. Home links to planned modules; those modules deliberately show an honest planned state. No authentication, backend, live feeds or deployment have been configured.
