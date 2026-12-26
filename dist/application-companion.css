@@ -1,0 +1,39 @@
+/* Application companion — isolated from existing PULSE and Hodu components. */
+#main .ac-shell{border:1px solid #d7e3fb;border-radius:16px;background:#f5f8ff;margin:18px 0 24px;padding:0;min-width:0;overflow-wrap:anywhere;color:var(--night)}
+#main .ac-shell>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 20px;min-height:48px;cursor:pointer}
+#main .ac-shell>summary::-webkit-details-marker,#main .ac-stage>summary::-webkit-details-marker{display:none}
+#main .ac-shell>summary strong{display:block;font-size:1.1rem;color:var(--night);line-height:1.35}
+#main .ac-shell>summary small{display:block;font-size:.9rem;font-weight:400;color:#49566a;line-height:1.4;margin-top:4px}
+#main .ac-toggle{font-size:1.5rem;line-height:1;color:var(--blue);font-weight:500;flex:none}
+#main .ac-shell[open]>summary .ac-toggle{transform:rotate(45deg)}
+#main .ac-body{padding:0 20px 18px}
+#main .ac-body p{font-size:1rem;line-height:1.55;margin:8px 0;max-width:none}
+#main .ac-body h3{font-size:1.23rem;letter-spacing:-.03em;margin:7px 0}
+#main .ac-body h4{text-transform:none;font-size:1.04rem;letter-spacing:-.015em;margin:9px 0}
+#main .ac-next,#main .ac-warning{background:#fff;border:1px solid #d9e3f8;border-radius:13px;padding:16px;margin:16px 0}
+#main .ac-next>span{font-size:.875rem;color:var(--blue);font-weight:700}
+#main .ac-warning{background:#fff9ee;border-color:#eacb8a;color:#63430e}
+#main .ac-body .ac-muted,#main .ac-body .ac-scope,#main .ac-source p,#main .ac-source small,#main .ac-example small{font-size:.875rem;color:#4c586b;line-height:1.45}
+#main .ac-stage{background:#fff;border:1px solid #dfe5ee;border-radius:12px;margin-top:10px;padding:0 14px}
+#main .ac-stage>summary{display:flex;list-style:none;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:11px 0;cursor:pointer;font-weight:700;line-height:1.4}
+#main .ac-stage>summary::after{content:'+';color:var(--blue);font-size:1.2rem;flex:none}
+#main .ac-stage[open]>summary::after{content:'−'}
+#main .ac-count{margin-left:auto;font-size:.88rem;color:#667085;font-weight:500}
+#main .ac-evidence{border-top:1px solid #e6e9ef;padding:14px 0}
+#main .ac-tags{display:flex;gap:6px;flex-wrap:wrap}
+#main .ac-tag{display:inline-block;background:#eff3fa;color:#36475e;font-size:.81rem;font-weight:650;padding:4px 8px;border-radius:6px}
+#main .ac-tag.ac-alert{background:#fff3d5;color:#66430a}
+#main .ac-dates{margin:8px 0;padding:8px 12px;background:#f2f6ff;border-radius:8px}
+#main .ac-dates p{margin:4px 0;font-size:.94rem;font-variant-numeric:tabular-nums}
+#main .ac-source{margin-top:12px}
+#main .ac-source small{display:block;margin:4px 0 8px}
+#main .ac-body a{color:var(--blue);font-weight:650;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+#main .ac-search{display:block;color:#435167;font-size:.875rem;font-weight:650;margin:16px 0 10px}
+#main .ac-search input{display:block;box-sizing:border-box;width:100%;min-height:46px;padding:12px;border:1px solid #cbd4e4;border-radius:10px;background:#fff;margin-top:6px;font:inherit;color:var(--night)}
+#main .ac-result{display:block;padding:12px 14px;margin:5px 0;background:#fff;border:1px solid #e1e7f0;border-radius:9px;text-decoration:none}
+#main .ac-result strong{font-size:1rem;display:block;line-height:1.35;color:var(--night)}
+#main .ac-result small{display:block;margin-top:3px;font-size:.875rem;font-weight:400;color:#4e5a69}
+#main .ac-example{padding:12px 0;border-top:1px solid #e6e9ef}
+#main .ac-more{min-height:44px;margin-top:8px}
+#main .ac-shell :focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media(max-width:560px){#main .ac-shell>summary{padding:15px}#main .ac-body{padding:0 12px 14px}#main .ac-stage{padding:0 12px}#main .ac-next,#main .ac-warning{padding:12px}}

@@ -1,0 +1,217 @@
+{
+  "a04-wdi-se-ter-enrr": {
+    "date": "2026-12-25",
+    "n": {
+      "attribution": "The World Bank: World Development Indicators: Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-11-19, date published: 2026-11",
+      "business_implication": "Signals education-system participation intensity but cannot alone forecast a graduate talent pipeline.",
+      "caveat": "Gross enrolment can exceed 100 because the numerator includes people outside the reference ages; it is not the probability of attendance or graduation. PULSE business interpretation: Signals education-system participation intensity but cannot alone forecast a graduate talent pipeline. Discussion question: Explain a gross rate over 100 without attributing an error. What graduation or field-of-study data would strengthen an employer's inference?",
+      "common_year": "2024",
+      "conversion_method": "No PULSE unit conversion; country values retain the source units and numerical precision. The displayed year is the latest with a nonmissing value for all three countries in the cited source at retrieval.",
+      "countries": [
+        "KOR",
+        "IND",
+        "USA"
+      ],
+      "definition": "Enrolment in tertiary education at any age divided by the population in the reference five-year age group immediately following upper-secondary school.",
+      "discussion_question": "Explain a gross rate over 100 without attributing an error. What graduation or field-of-study data would strengthen an employer's inference?",
+      "indicator_code": "SE.TER.ENRR",
+      "latest_non_null_by_country": {
+        "IND": "2025",
+        "KOR": "2024",
+        "USA": "2024"
+      },
+      "license_review": "GO_with_provider_sharealike — WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only.",
+      "linked_records": [],
+      "methodology": "World Bank compiles a harmonized indicator from the named primary providers; use the series-specific metadata linked below. Enrolment in tertiary education at any age divided by the population in the reference five-year age group immediately following upper-secondary school.",
+      "official_indicator_name": "School enrollment, tertiary (% gross)",
+      "original_provider": "The World Bank: World Development Indicators: Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-11-19, date published: 2026-11 | WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://databrowser.uis.unesco.org/terms-and-conditions | Adapted from UNESCO Institute for Statistics (UIS), https://databrowser.uis.unesco.org/, extracted 2026-12-25 via World Bank WDI. Adapted UIS content licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/.",
+      "public_display_gate": "GO_with_provider_sharealike",
+      "public_display_scope": "WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only.",
+      "public_display_terms_urls": [
+        "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+        "https://databrowser.uis.unesco.org/terms-and-conditions"
+      ],
+      "source_release": "2026-12-16",
+      "source_transform": "Subset to KOR/IND/USA and latest common non-null year. Original teaching text is by PULSE; it is not a provider conclusion.",
+      "units": "percent of the official post-secondary reference age group (gross)",
+      "values": {
+        "IND": 34.41846597,
+        "KOR": 111.853302001953,
+        "USA": 84.660041809082
+      },
+      "values_as_published": {
+        "IND": "34.41846597",
+        "KOR": "111.853302001953",
+        "USA": "84.660041809082"
+      }
+    },
+    "urls": [
+      "https://api.worldbank.org/v2/country/KOR;IND;USA/indicator/SE.TER.ENRR?format=json&per_page=1000&source=2",
+      "https://api.worldbank.org/v2/sources/2/series/SE.TER.ENRR/metadata?format=json",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://databrowser.uis.unesco.org/terms-and-conditions",
+      "https://api.worldbank.org/v2/country/KOR/indicator/SE.TER.ENRR?source=2&date=2000:2026&format=json&per_page=100",
+      "https://api.worldbank.org/v2/country/IND/indicator/SE.TER.ENRR?source=2&date=2000:2026&format=json&per_page=100",
+      "https://api.worldbank.org/v2/country/USA/indicator/SE.TER.ENRR?source=2&date=2000:2026&format=json&per_page=100"
+    ]
+  },
+  "a04-wdi-se-xpd-totl-gd-zs": {
+    "date": "2026-12-25",
+    "n": {
+      "attribution": "The World Bank: World Development Indicators: Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2026-11-19, date published: 2026-11",
+      "business_implication": "Compare public resource commitments separately from enrolment, learning achievement and university funding per student.",
+      "caveat": "Public expenditure does not cover all private spending or identify outcomes. Fiscal coverage, levels of government and reporting calendars may differ. PULSE business interpretation: Compare public resource commitments separately from enrolment, learning achievement and university funding per student. Discussion question: Construct a case in which the lowest GDP share coexists with higher spending per student than a higher-share economy.",
+      "common_year": "2022",
+      "conversion_method": "No PULSE unit conversion; country values retain the source units and numerical precision. The displayed year is the latest with a nonmissing value for all three countries in the cited source at retrieval.",
+      "countries": [
+        "KOR",
+        "IND",
+        "USA"
+      ],
+      "definition": "General government education expenditure, including spending across educational levels, relative to national GDP.",
+      "discussion_question": "Construct a case in which the lowest GDP share coexists with higher spending per student than a higher-share economy.",
+      "indicator_code": "SE.XPD.TOTL.GD.ZS",
+      "latest_non_null_by_country": {
+        "IND": "2023",
+        "KOR": "2023",
+        "USA": "2022"
+      },
+      "license_review": "GO_with_provider_sharealike — WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only.",
+      "linked_records": [],
+      "methodology": "World Bank compiles a harmonized indicator from the named primary providers; use the series-specific metadata linked below. General government education expenditure, including spending across educational levels, relative to national GDP.",
+      "official_indicator_name": "Government expenditure on education, total (% of GDP)",
+      "original_provider": "The World Bank: World Development Indicators: Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2026-11-19, date published: 2026-11 | WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://databrowser.uis.unesco.org/terms-and-conditions | Adapted from UNESCO Institute for Statistics (UIS), https://databrowser.uis.unesco.org/, extracted 2026-12-25 via World Bank WDI. Adapted UIS content licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/.",
+      "public_display_gate": "GO_with_provider_sharealike",
+      "public_display_scope": "WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only.",
+      "public_display_terms_urls": [
+        "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+        "https://databrowser.uis.unesco.org/terms-and-conditions"
+      ],
+      "source_release": "2026-12-16",
+      "source_transform": "Subset to KOR/IND/USA and latest common non-null year. Original teaching text is by PULSE; it is not a provider conclusion.",
+      "units": "percent of GDP",
+      "values": {
+        "IND": 4.098658142,
+        "KOR": 5.40910005569458,
+        "USA": 6.94075012207031
+      },
+      "values_as_published": {
+        "IND": "4.098658142",
+        "KOR": "5.40910005569458",
+        "USA": "6.94075012207031"
+      }
+    },
+    "urls": [
+      "https://api.worldbank.org/v2/country/KOR;IND;USA/indicator/SE.XPD.TOTL.GD.ZS?format=json&per_page=1000&source=2",
+      "https://api.worldbank.org/v2/sources/2/series/SE.XPD.TOTL.GD.ZS/metadata?format=json",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://databrowser.uis.unesco.org/terms-and-conditions",
+      "https://api.worldbank.org/v2/country/KOR/indicator/SE.XPD.TOTL.GD.ZS?source=2&date=2000:2026&format=json&per_page=100",
+      "https://api.worldbank.org/v2/country/IND/indicator/SE.XPD.TOTL.GD.ZS?source=2&date=2000:2026&format=json&per_page=100",
+      "https://api.worldbank.org/v2/country/USA/indicator/SE.XPD.TOTL.GD.ZS?source=2&date=2000:2026&format=json&per_page=100"
+    ]
+  },
+  "a04-wdi-sp-pop-scie-rd-p6": {
+    "date": "2026-12-25",
+    "n": {
+      "attribution": "The World Bank: World Development Indicators: Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02",
+      "business_implication": "Shows research workforce intensity as a separate input from national R&D expenditure.",
+      "caveat": "Researcher estimates and reference years vary; the latest three-country overlap is historical, not current available talent. It measures people engaged in research, not number of vacancies or patents. Source documentation uses full-time equivalents; do not infer distinct individual headcounts. PULSE business interpretation: Shows research workforce intensity as a separate input from national R&D expenditure. Discussion question: Use the three densities to rank intensity. Which denominator and which additional dataset would be necessary to estimate actual national headcounts and industry availability?",
+      "common_year": "2020",
+      "conversion_method": "No PULSE unit conversion; country values retain the source units and numerical precision. The displayed year is the latest with a nonmissing value for all three countries in the cited source at retrieval.",
+      "countries": [
+        "KOR",
+        "IND",
+        "USA"
+      ],
+      "definition": "Researchers undertaking R&D relative to population, per million people in the UIS-derived WDI series.",
+      "discussion_question": "Use the three densities to rank intensity. Which denominator and which additional dataset would be necessary to estimate actual national headcounts and industry availability?",
+      "indicator_code": "SP.POP.SCIE.RD.P6",
+      "latest_non_null_by_country": {
+        "IND": "2020",
+        "KOR": "2023",
+        "USA": "2022"
+      },
+      "license_review": "GO_with_provider_sharealike — WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only.",
+      "linked_records": [],
+      "measurement_scope": "The research workforce metric is not per graduate or per laboratory; the common year is 2020. The source methodology calls for FTE researchers where available; source conventions can differ.",
+      "methodology": "World Bank compiles a harmonized indicator from the named primary providers; use the series-specific metadata linked below. Researchers undertaking R&D relative to population, per million people in the UIS-derived WDI series.",
+      "official_indicator_name": "Researchers in R&D (per million people)",
+      "original_provider": "The World Bank: World Development Indicators: Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 | WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://databrowser.uis.unesco.org/terms-and-conditions | Adapted from UNESCO Institute for Statistics (UIS), https://databrowser.uis.unesco.org/, extracted 2026-12-25 via World Bank WDI. Adapted UIS content licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/.",
+      "public_display_gate": "GO_with_provider_sharealike",
+      "public_display_scope": "WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only.",
+      "public_display_terms_urls": [
+        "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+        "https://databrowser.uis.unesco.org/terms-and-conditions"
+      ],
+      "source_release": "2026-12-16",
+      "source_transform": "Subset to KOR/IND/USA and latest common non-null year. Original teaching text is by PULSE; it is not a provider conclusion.",
+      "units": "researchers in R&D per million people",
+      "values": {
+        "IND": 259.26325,
+        "KOR": 8620.009,
+        "USA": 4567.79267
+      },
+      "values_as_published": {
+        "IND": "259.26325",
+        "KOR": "8620.009",
+        "USA": "4567.79267"
+      }
+    },
+    "urls": [
+      "https://api.worldbank.org/v2/country/KOR;IND;USA/indicator/SP.POP.SCIE.RD.P6?format=json&per_page=1000&source=2",
+      "https://api.worldbank.org/v2/sources/2/series/SP.POP.SCIE.RD.P6/metadata?format=json",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://databrowser.uis.unesco.org/terms-and-conditions",
+      "https://api.worldbank.org/v2/country/KOR/indicator/SP.POP.SCIE.RD.P6?source=2&date=2000:2026&format=json&per_page=100",
+      "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.SCIE.RD.P6?source=2&date=2000:2026&format=json&per_page=100",
+      "https://api.worldbank.org/v2/country/USA/indicator/SP.POP.SCIE.RD.P6?source=2&date=2000:2026&format=json&per_page=100"
+    ]
+  },
+  "a04-wdi-gb-xpd-rsdv-gd-zs": {
+    "date": "2026-12-24",
+    "n": {
+      "caveat": "Reporting lag likely; economy-wide, not corporate R&D alone.",
+      "common_year": "2022",
+      "countries": [
+        "KOR",
+        "IND",
+        "USA"
+      ],
+      "evidence_notes": "Direct World Bank API raw snapshot; latest year with all three nonnull.",
+      "indicator_code": "GB.XPD.RSDV.GD.ZS",
+      "license_review": "WDI CC BY 4.0 and UIS CC BY-SA 4.0. Adapted from UNESCO Institute for Statistics (UIS), https://databrowser.uis.unesco.org/resources/bulk, extracted 2026-12-24 via World Bank WDI. Selected three countries and common year; source values unchanged. CC BY-SA 4.0.",
+      "official_indicator_name": "Research and development expenditure (% of GDP)",
+      "original_provider": "The World Bank: World Development Indicators: Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02. Extracted 2026-12-24 via WDI. | WDI CC BY 4.0 and UIS CC BY-SA 4.0. Adapted from UNESCO Institute for Statistics (UIS), https://databrowser.uis.unesco.org/resources/bulk, extracted 2026-12-24 via World Bank WDI. Selected three countries and common year; source values unchanged. CC BY-SA 4.0.",
+      "units": "percent of GDP",
+      "values": {
+        "IND": 0.81699,
+        "KOR": 4.84753,
+        "USA": 3.48097
+      },
+      "attribution": "The World Bank: World Development Indicators: Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02. Extracted 2026-12-24 via WDI.",
+      "public_display_gate": "GO_with_provider_sharealike",
+      "public_display_terms_urls": [
+        "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+        "https://datacatalog.worldbank.org/public-licenses#cc-by",
+        "https://data.worldbank.org/indicator/gb.xpd.rsdv.gd.zs",
+        "https://databrowser.uis.unesco.org/terms-and-conditions",
+        "https://creativecommons.org/licenses/by-sa/4.0/"
+      ],
+      "rights_review_date": "2026-12-25"
+    },
+    "urls": [
+      "https://api.worldbank.org/v2/country/KOR;IND;USA/indicator/GB.XPD.RSDV.GD.ZS?format=json&date=2015:2025&per_page=100",
+      "https://api.worldbank.org/v2/indicator/GB.XPD.RSDV.GD.ZS?format=json",
+      "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://data.worldbank.org/indicator/gb.xpd.rsdv.gd.zs",
+      "https://databrowser.uis.unesco.org/terms-and-conditions",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+/* 04 engineering pass. Existing desktop visual system remains intact. */
+.p04-sr{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.p04-skip{position:fixed;left:12px;top:12px;z-index:9999;transform:translateY(-200%);padding:12px 16px;background:#fff;color:#0d38ba;border:2px solid #0d38ba;border-radius:5px;font-weight:700}
+.p04-skip:focus{transform:none}
+#p04-nav-backdrop{position:fixed;inset:0;background:#10152955;z-index:7}
+#p04-nav-backdrop[hidden],.p04-layer-retry[hidden]{display:none!important}
+.p04-lab-jumps{display:none}
+.p04-layer-retry{position:absolute;left:12px;right:12px;bottom:12px;z-index:18;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;background:#fffffff2;border:1px solid #bc9b91;padding:8px;font-size:13px}
+.p04-layer-retry button{min-height:36px;padding:4px 12px;border:1px solid #124df5;color:#0d38ba;background:#fff;border-radius:4px}
+.p02-table-wrap{max-width:100%;overscroll-behavior-inline:contain}
+.p02-comparison th{vertical-align:top}
+.p02-researcher-row input,.p02-university-row input{min-width:24px;min-height:24px;cursor:pointer}
+.p02-researcher-row{grid-template-columns:24px minmax(0,2fr) minmax(0,.9fr) minmax(0,1.7fr)}
+.p02-researcher-head{padding-left:49px}
+.p02-researcher-row button{min-height:28px}
+.p02-atlas-call.small h2{font-size:17px;line-height:1.35}
+body.r6-lab .r6-review-source{min-height:28px}
+body.r5-parallax .r5-reveal{touch-action:pan-y}
+body.r7-dna .r7-plate-hit:disabled{cursor:default;pointer-events:none}
+#main :is(h1,article,section,aside)[tabindex="-1"]:focus{outline:none}
+#main :is(h1,article,section,aside)[tabindex="-1"]:focus-visible{outline:2px solid #124df5;outline-offset:3px}
+@media(max-width:950px){
+ .p02-page,.p02-body,.p02-master,.p02-dossier,.p02-directory,.p02-company-grid,.p02-company-archive,.p02-atlas-layout{min-width:0;max-width:100%}
+ .p02-domain-bar .p02-buttons{flex-wrap:wrap}
+ .p02-tabs{justify-content:flex-start}
+ .p02-tabs button{flex:0 0 auto}
+ .p02-table-wrap{width:100%;max-width:100%}
+ .p02-comparison{min-width:580px}
+ .p02-campus{scroll-margin-top:70px}
+ .p02-company-actions{flex-wrap:wrap}
+}
+@media(max-width:650px){
+ .p02-page .p02-btn,.p02-page .p02-tabs button,.p02-select,.p02-search,.p02-icon{min-height:44px}
+ .p02-page .p02-btn{font-size:14px!important;white-space:normal}
+ .p02-page .p02-tabs button{font-size:14px}
+ .p02-page .p02-select select,.p02-page .p02-search input{font-size:16px;min-width:0}
+ .p02-domain-bar .p02-buttons{width:100%;max-width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .p02-domain-bar .p02-buttons .primary{grid-column:1/-1}
+ .p02-pin{min-height:58px}.p02-pin b{font-size:14px;line-height:1.25}
+ .p02-home-story{grid-template-columns:minmax(0,1fr)}
+ .p02-home-story .r1-thumb{height:165px}
+ .p02-resume-row{min-width:0}
+ .p02-home-links button,.p02-link{min-height:34px}
+ .p02-filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .p02-filters .p02-btn{grid-column:1/-1}
+ .p02-tools{flex-wrap:wrap}
+ .p02-university-row{gap:7px;padding-inline:8px}
+ .p02-university-row .p02-icon{min-width:40px;width:40px;height:44px}
+ .p02-university-row input,.p02-researcher-row input{width:28px;height:28px;margin:0}
+ .p02-university-main{gap:9px}.p02-university-main img{width:64px;height:54px}
+ .p02-university-main b{font-size:14px;overflow-wrap:anywhere}
+ .p02-university-main small{font-size:12px}
+ .p02-uni-focus{grid-template-columns:68px minmax(0,1fr)}
+ .p02-fac-filter>.p02-select{flex:1 1 calc(50% - 8px);min-width:0;max-width:none}
+ .p02-fac-filter>.p02-btn{flex:1 1 calc(50% - 8px)}
+ .p02-researcher-head{display:none}
+ .p02-researcher-row{grid-template-columns:30px minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;gap:4px 10px;padding:11px 8px}
+ .p02-researcher-row input{grid-column:1;grid-row:1/3}
+ .p02-researcher-row .p02-person{grid-column:2/4;grid-row:1;min-height:30px;font-size:15px}
+ .p02-researcher-row .p02-person b{font-size:15px}
+ .p02-researcher-row>button:not(.p02-person){font-size:13px;min-height:36px}
+ .p02-researcher-row>button.p02-muted{font-size:13px}
+ .p02-atlas-collapsed{grid-template-columns:minmax(0,1fr) 16px;gap:5px}
+ .p02-atlas-collapsed>svg{grid-column:2;grid-row:1/4}
+ .p02-atlas-collapsed>span,.p02-atlas-collapsed>small{grid-column:1}
+ .p02-tree-tags{min-width:0}
+ .p02-company-filter{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .p02-company-filter .p02-search{grid-column:1/-1}
+ .p02-company-filter .p02-count{grid-column:auto;min-width:0}
+ .p02-company-actions .p02-buttons{width:100%;flex-wrap:wrap}
+ .p02-company-row{grid-template-columns:38% minmax(0,1fr);gap:9px}
+ .p02-company-row .p02-photo.thumb{height:115px}
+ .p02-company-row p{overflow-wrap:anywhere}
+ .p02-segments{grid-template-columns:minmax(0,1fr)}
+ .p02-company-facts>div{grid-template-columns:40% 60%}
+ .p02-company-facts dd{overflow-wrap:anywhere}
+ .p02-tray{padding:8px;gap:8px}
+ .p02-campus-credit{min-height:28px}
+ body.r5-parallax .r5-mode-controls button,body.r7-dna .r7-mode-controls button{min-height:44px}
+ body.r5-parallax .r5-handle{width:44px;height:44px}
+ body.r5-parallax .r5-perspectives{grid-template-columns:minmax(0,1fr)}
+ body.r5-parallax .r5-reveal-figure{grid-column:auto;grid-row:1}
+ body.r5-parallax .r5-lens{height:auto}
+ body.r5-parallax .r5-lens dd{font-size:14px}
+ body.r6-lab .p04-lab-jumps{display:flex;gap:6px;position:sticky;top:var(--r1-top,54px);z-index:4;padding:7px 0;background:var(--pulse-paper,#ffffff);border-bottom:1px solid var(--pulse-rule,#dfe3eb)}
+ .p04-lab-jumps button{flex:1;min-height:40px;padding:7px;border:1px solid var(--pulse-rule,#dfe3eb);background:var(--pulse-surface,#f4f7fc);color:var(--pulse-crimson,#124df5);border-radius:4px;font-weight:600}
+ body.r6-lab :is(.r6-archive,.r6-reader,.r6-evidence){scroll-margin-top:110px;min-width:0}
+ body.r6-lab .r6-review-source{min-height:40px}
+ body.r6-lab .r6-deck-controls button{min-width:44px;min-height:44px}
+ body.r6-lab .r6-toolbar input,body.r6-lab .r6-toolbar select,body.r7-dna .r7-toolbar select,body.r5-parallax select{font-size:16px}
+ body.r7-dna .r7-model{min-width:0}
+ body.r7-dna .r7-layer-options{padding-bottom:8px}
+ body.r7-dna .r7-evolution-track button{min-height:48px;min-width:0}
+ body.r7-dna .r7-evolution-track button strong{font-size:12px;overflow-wrap:anywhere}
+}
+@media(max-width:390px){
+ .p02-hero h1{font-size:29px;line-height:1.1}
+ .p02-pins{grid-template-columns:1fr}
+ .p02-continuum{background-position:center}
+ .p02-university-main img{width:49px;height:49px}
+ .p02-uni-focus{grid-template-columns:minmax(0,1fr)}
+ .p02-uni-focus img{max-width:90px}
+ .p02-atlas-expanded{padding:10px}
+ .p02-tree-member{grid-template-columns:minmax(0,1fr);gap:7px}
+ .p02-tree-tags:before,.p02-tree-tags button:before{display:none}
+ .p02-segments{min-width:0}
+ body.r7-dna .r7-model{height:305px}
+ body.r7-dna .r7-layer-callout span{max-width:55px}
+ body.r7-dna .r7-evolution-track button{padding-inline:2px}
+}
+@media(prefers-reduced-motion:reduce){.p04-skip{transition:none}*{scroll-behavior:auto!important}}

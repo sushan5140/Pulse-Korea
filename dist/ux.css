@@ -1,0 +1,52 @@
+/* Shared navigation and small controls, matching the Pulse type and palette. */
+#main .px-return{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding-block:10px 3px;margin:8px 0 4px;font:650 .95rem/1.35 DM,Arial,sans-serif}
+#main .px-return.px-detail{position:sticky;top:0;z-index:12;background:#fff;padding-block:6px;min-height:48px;border-bottom:1px solid var(--rule)}
+#main .px-return .px-back{display:inline-flex;align-items:center;gap:5px;min-height:44px;color:var(--blue);text-align:left;padding-inline:2px 10px;max-width:100%}
+.px-back svg{width:17px;height:17px;flex:none}
+#main .px-return .px-parent{display:flex;align-items:center;min-height:44px;color:var(--soft);font-weight:600;text-align:right}
+#main .px-return :is(a,button):hover{text-decoration:underline;text-underline-offset:3px}
+#main .pi .intro4{margin-top:13px}
+#main .px-return+.trail{padding-top:13px}
+#main .trail span{border:0;padding-left:0}
+#main .pi-detail .pi-rail button.pi-pin{display:flex;width:auto;min-width:84px;height:44px;padding:0 15px;gap:8px;font-weight:650;border-radius:30px}
+#main .px-text-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--rule);border-radius:30px;color:var(--night);padding-inline:15px;font:650 .94rem DM,Arial,sans-serif;white-space:nowrap}
+#main .px-text-button:hover{background:#f2f6ff;color:var(--blue)}
+#main [data-pi-search-clear]{width:36px;height:40px;flex:none;color:var(--soft);font-size:1.4rem;border-radius:20px}
+#main [data-pi-search-clear]:hover{background:#edf3ff;color:var(--blue)}
+#main [data-pi-search-clear][hidden]{display:none}
+#main .pi-search input::-webkit-search-cancel-button{display:none}
+#main .options summary{gap:6px}
+.px-filter-count:empty{display:none}
+#palette .px-search-close{display:grid;place-items:center;width:44px;height:44px;flex:none;border-radius:50%;border:1px solid #dce2ed;background:#fff;font-size:1.65rem;color:#17223a;cursor:pointer}
+#palette .px-search-close:hover{background:#edf3ff;color:#154bfa}
+#palette #command-input{min-width:0}
+#palette .px-search-close:focus-visible,#main :is(input,select,summary,textarea):focus-visible{outline:2px solid #154bfa;outline-offset:3px}
+html{scroll-padding-top:72px;scroll-padding-bottom:126px}
+#main :is(a,button,input,select,textarea,summary){scroll-margin-top:64px}
+#main .pi-content[aria-busy=true]{color:var(--soft)}
+#main .pi-mini .pi-pin{width:44px;height:44px}
+#main .pi-mini label,#main .pi button[data-pi-watch]{min-height:44px}
+@media(max-width:680px){
+ #main .px-return{font-size:.87rem;padding-block:4px;gap:8px;min-height:46px;margin:3px 0}
+ #main .px-return .px-parent{max-width:48%;font-size:.81rem}
+ #main .pi-detail .pi-rail{gap:8px}
+ #main .pi-detail .pi-rail :is(a,button){min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+ #main .pi-rail button[data-pi-tip]{margin-left:0}
+ #main .pi-detail .pi-rail>a{padding-inline:8px}
+ #main .pi-detail .pi-rail{padding-block:0 12px}
+ #main .trail{flex-wrap:wrap}
+ #main .trail .px-text-button{margin-left:auto}
+ #main .pi-search{padding-inline:10px}
+ #main .pi-mini label{min-height:44px}
+ #palette .palette-foot{display:none}
+}
+@media(prefers-reduced-motion:reduce){#main .px-return *{transition:none!important}}
+#toast{display:flex;visibility:hidden;align-items:center;gap:12px;max-width:calc(100vw - 28px);width:max-content;z-index:30;border-radius:18px;line-height:1.4}
+#toast.show{visibility:visible}
+#toast.show.px-action-toast{pointer-events:auto;padding-right:8px}
+#toast button{min-height:44px;padding:0 16px;border:0;border-radius:22px;background:#fff;color:#1541d2;font:700 .95rem DM,Arial,sans-serif;cursor:pointer}
+#toast button:focus-visible{outline:3px solid #91adff;outline-offset:2px}
+#main #pi-content[aria-busy=true]{color:var(--soft);padding:22px 0}
+#main .ink button.px-text-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--rule);border-radius:30px;color:var(--night);padding:0 14px;font:650 .94rem DM,Arial,sans-serif}
+#main .ink button.px-text-button:hover{background:#f2f6ff;color:var(--blue)}
+@media(max-width:410px){#main .ink button.px-text-button{padding-inline:10px;font-size:.88rem}#main .pi-detail .pi-rail button.pi-pin{padding-inline:10px;min-width:74px}}

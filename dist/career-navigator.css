@@ -1,0 +1,36 @@
+/* Scoped B7 controls; no changes to Hodu, home or existing component styles. */
+#main .cn-shell{border:1px solid #dce5f4;border-radius:16px;background:#f8faff;margin:18px 0 24px;color:var(--night,#18243a);min-width:0;overflow-wrap:anywhere}
+#main .cn-shell>summary,#main .cn-result>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 20px;min-height:48px}
+#main .cn-shell summary::-webkit-details-marker,#main .cn-result summary::-webkit-details-marker{display:none}
+#main .cn-shell>summary strong{display:block;font-size:1.12rem;line-height:1.35}
+#main .cn-shell>summary small{display:block;margin-top:4px;color:#49566a;font-size:.9rem;font-weight:400}
+#main .cn-toggle{font-size:1.5rem;color:var(--blue,#1746dc);flex:none}
+#main .cn-shell[open]>summary .cn-toggle{transform:rotate(45deg)}
+#main .cn-body{padding:0 20px 20px}
+#main .cn-intro,#main .cn-detail p{line-height:1.55;margin:10px 0;font-size:.94rem;max-width:100%}
+#main .cn-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+#main .cn-shell button{font:inherit;cursor:pointer;border:1px solid #c8d4e6;background:white;color:#25354c;border-radius:10px;min-height:44px;padding:10px 13px;text-align:left}
+#main .cn-shell button[aria-pressed=true]{color:white;background:#1745d9;border-color:#1745d9}
+#main .cn-shell button:focus-visible,#main .cn-shell summary:focus-visible,#main .cn-shell a:focus-visible,#main .cn-shell input:focus-visible{outline:3px solid #3064e9;outline-offset:3px}
+#main .cn-search{display:grid;gap:7px;font-size:.9rem;font-weight:600}
+#main .cn-search input{font:inherit;background:white;color:#18243a;border:1px solid #bfcce2;border-radius:10px;width:100%;min-height:44px;padding:10px 12px;box-sizing:border-box}
+#main .cn-count{font-size:.82rem;color:#56657a;margin:14px 0 8px}
+#main .cn-result{border:1px solid #dce5f4;background:white;border-radius:12px;margin:8px 0}
+#main .cn-result>summary{padding:13px 15px}
+#main .cn-result>summary strong,#main .cn-result>summary small,#main .cn-result>summary div>span{display:block}
+#main .cn-result>summary small{color:#365ca2;font-size:.76rem;margin-bottom:4px}
+#main .cn-result>summary div>span{color:#56657a;font-size:.84rem;margin-top:3px;font-weight:400}
+#main .cn-chevron{font-size:1.6rem;flex:none;color:#5272a5}
+#main .cn-result[open] .cn-chevron{transform:rotate(90deg)}
+#main .cn-detail{padding:0 15px 15px;overflow-wrap:anywhere}
+#main .cn-detail h4{margin:13px 0 7px;font-size:1rem}
+#main .cn-detail li{line-height:1.5;margin:6px 0;font-size:.9rem}
+#main .cn-detail ul{padding-left:20px}
+#main .cn-detail li small{display:block;color:#516176;margin:4px 0}
+#main .cn-related{padding:12px 0;border-top:1px solid #e2e8f0;margin-top:12px}
+#main .cn-related summary{cursor:pointer;font-size:.92rem;font-weight:600;min-height:32px}
+#main .cn-note{color:#4d607a;font-size:.85rem}
+#main .cn-choices{display:grid;gap:8px;margin:10px 0}
+#main .cn-answer{padding:14px;background:#edf5ff;border-radius:10px;margin-top:12px}
+#main .cn-more{width:100%;text-align:center;margin-top:8px}
+@media(max-width:540px){#main .cn-shell>summary{padding:15px 13px}#main .cn-body{padding:0 12px 14px}#main .cn-tabs{gap:6px}#main .cn-tabs button{flex:1 1 42%;font-size:.85rem}#main .cn-result>summary{padding:12px}#main .cn-detail{padding:0 12px 12px}}

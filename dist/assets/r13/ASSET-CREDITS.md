@@ -1,0 +1,4 @@
+# Asset credits
+- **Yonsei-Approved.webp:** Underwood Hall, Yonsei University, by Thinkinglex, 2 February 2009. Public-domain dedication. Source: https://commons.wikimedia.org/wiki/File:Underwood_hall.jpg . Reused from approved R2, resized/cropped preview.
+- **Samsung-Chip-Approved.webp:** Samsung M470T6554EZ3-CE6 – Microchip HS52I7261WE, © Raimond Spekking, CC BY-SA 4.0. Source: https://commons.wikimedia.org/wiki/File:Samsung_M470T6554EZ3-CE6_-_Microchip_HS52I7261WE-5054.jpg . License: https://creativecommons.org/licenses/by-sa/4.0/ . Reused from approved R4; resized/cropped preview. The adapted photograph remains under CC BY-SA 4.0. No endorsement implied.
+- All other imagery is original PULSE conceptual/editorial illustration, including the newly generated R13 photography. No actual research outcomes, admissions awards, affiliation or private saved activity is asserted.

@@ -1,0 +1,39 @@
+/* Keep the illustration in normal layout even with scripting or motion off. */
+.cub{display:block;position:relative;flex:none;width:68px;aspect-ratio:1;mix-blend-mode:multiply;user-select:none;line-height:0}
+body .cub>canvas,body .cub>img,#main .ink .cub>img,#main .cub>canvas{
+ display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;margin:0;animation:none;pointer-events:none;object-fit:contain
+}
+body .cub>canvas,#main .cub>canvas{inset:-13.02326%;width:126.04652%;height:126.04652%;visibility:hidden}
+.cub.playing>img{visibility:hidden}
+body .cub.playing>canvas,#main .cub.playing>canvas{visibility:visible}
+.intro4 .cub{width:clamp(118px,13.5vw,205px);margin-right:4%}
+#main .counsel .cub{width:clamp(76px,19%,154px)}
+.hint4 .cub{width:53px}
+.note-head,.dossier-guide{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#main .note-head{margin:-10px 0 -4px}
+#main .note-head h2,#main .note-head label{margin:0}
+.note-head .cub{width:clamp(67px,6.4vw,97px)}
+#main .r6-note-inspector .note-head{margin:4px 0}
+#main .r6-note-inspector .cub{width:58px}
+.dossier-guide{margin-top:10px}
+#main .dossier-guide .v-return{margin:0}
+#palette .palette-head{padding:7px 18px;gap:11px}
+.finder,.dialog-writer{width:54px}
+.dialog-writer+h2{flex:1}
+#toast.with-cub{display:flex;align-items:center;gap:10px;max-width:93vw;width:max-content;box-sizing:border-box;padding:6px 23px 6px 10px;background:white;color:#12234c;box-shadow:0 6px 32px #081c4e24;border:1px solid #d6e3fa;font-weight:650;border-radius:34px}
+#toast .cub{width:47px}
+@media(max-width:900px){.intro4 .cub{margin:0}}
+@media(max-width:680px){
+ .intro4 .cub{position:absolute;width:68px;right:0;top:0}
+ #main .counsel .cub{width:clamp(62px,19vw,108px)}
+ #palette .palette-head{padding:7px 12px;gap:6px}
+ .finder,.dialog-writer{width:42px}
+ #modal .dialog-heading:has(.cub){gap:9px}
+ #modal .dialog-heading:has(.cub) h2{font-size:1.2rem}
+}
+@media(prefers-reduced-motion:reduce){
+ body .cub.playing>canvas,#main .cub.playing>canvas{visibility:hidden}
+ .cub.playing>img{visibility:visible}
+}
+
+#main .review{scroll-margin-top:44px}

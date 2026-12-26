@@ -1,0 +1,229 @@
+/* PULSE 01 — approved Hanji design system.
+   Scope: R1–R7; untouched modules retain their own visual treatment.
+   Legacy route variables map to these semantic tokens so artwork, layout
+   geometry and stateful module renderers remain independent. */
+:root {
+  --pulse-ink: #101529;
+  --pulse-crimson: #124df5;
+  --pulse-crimson-dark: #0d38ba;
+  --pulse-paper: #ffffff;
+  --pulse-surface: #f4f7fc;
+  --pulse-rule: #dfe3eb;
+  --pulse-selected: #e7f0ff;
+  --pulse-muted: #464f64;
+  --pulse-focus: #124df5;
+  --pulse-source-needed: #f1ebe0;
+  --pulse-source-ink: #654916;
+  --pulse-illustrative: #f4f7fc;
+  --pulse-verified: #e4efe8;
+  --pulse-verified-ink: #28563b;
+  --pulse-s4: 4px; --pulse-s8: 8px; --pulse-s12: 12px; --pulse-s16: 16px;
+  --pulse-s20: 20px; --pulse-s24: 24px; --pulse-s32: 32px; --pulse-s48: 48px;
+  --pulse-radius: 6px;
+  --pulse-heading: 42px; --pulse-section: 25px; --pulse-record: 18px;
+  --pulse-body: 16px; --pulse-control: 15px; --pulse-meta: 13px;
+  --pulse-press: 120ms; --pulse-selection: 180ms; --pulse-panel: 240ms; --pulse-assembly: 380ms;
+  --pulse-ease: cubic-bezier(.2,.75,.25,1);
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) {
+  --ink: var(--pulse-ink); --muted: var(--pulse-muted); --paper: var(--pulse-paper);
+  --surface: var(--pulse-surface); --line: var(--pulse-rule); --red: var(--pulse-crimson);
+  --red-dark: var(--pulse-crimson-dark); --red-pale: var(--pulse-selected);
+  --r1-red: var(--pulse-crimson); --r1-ink: var(--pulse-ink); --r1-line: var(--pulse-rule);
+  --r1-side: 216px; --r1-top: 64px; --r1-title: 144px; --r1-gutter: var(--pulse-s32);
+  --r2-red: var(--pulse-crimson); --r2-line: var(--pulse-rule); --r2-muted: var(--pulse-muted);
+  --r2-pad: var(--r1-gutter); --r2-inner: var(--pulse-s20);
+  --r3-red: var(--pulse-crimson); --r3-line: var(--pulse-rule); --r3-muted: var(--pulse-muted);
+  --r3-pad: var(--r1-gutter); --r3-body: var(--pulse-paper);
+  --r4-red: var(--pulse-crimson); --r4-line: var(--pulse-rule); --r4-pad: var(--r1-gutter);
+  --r4-paper: var(--pulse-paper);
+  --r5-red: var(--pulse-crimson); --r5-line: var(--pulse-rule); --r5-pad: var(--r1-gutter); --r5-paper: var(--pulse-paper);
+  --r6-red: var(--pulse-crimson); --r6-line: var(--pulse-rule); --r6-pad: var(--r1-gutter); --r6-paper: var(--pulse-paper);
+  --r7-red: var(--pulse-crimson); --r7-line: var(--pulse-rule); --r7-pad: var(--r1-gutter); --r7-paper: var(--pulse-paper);
+  background: var(--pulse-paper); color: var(--pulse-ink);
+  font-family: "Pulse Inter", Inter, Arial, sans-serif;
+  accent-color: var(--pulse-crimson);
+}
+/* Shared workspace shell; keep the route's actual Hanji background image. */
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .shell {grid-template-columns:var(--r1-side) minmax(0,1fr)}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .workspace {background:var(--pulse-paper);min-width:0}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .sidebar {
+  background:var(--pulse-surface); border-right:1px solid var(--pulse-rule);
+  padding:24px 12px 16px; scrollbar-width:thin; gap:0;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .brand {
+  font-size:28px; color:var(--pulse-ink); margin:0 0 32px;
+  padding:0 10px; gap:7px; font-weight:700;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .navlink {
+  min-height:38px; padding:8px 8px 8px 12px; gap:12px; color:var(--pulse-ink);
+  font-size:13.5px; line-height:1.30; font-weight:400; border-radius:var(--pulse-radius);
+  transition:background var(--pulse-selection),color var(--pulse-selection);
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .navlink.active {
+  color:var(--pulse-crimson); background:var(--pulse-selected); font-weight:700;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .navlink.active:before {width:3px;top:3px;bottom:3px}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .navlink:not(.active):hover {background:#dfe3eb}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .r1-nav-workspace {margin:16px 0 0;padding-top:14px;border-color:var(--pulse-rule)}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .r1-nav-workspace .navlink {padding-left:12px;gap:12px}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .r1-nav-title {font-size:14px;padding-left:12px;margin-bottom:6px}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .side-bottom {
+  display:flex; flex-shrink:0; min-height:32px; margin-top:auto; padding:14px 10px 0;
+  border-color:var(--pulse-rule); color:var(--pulse-muted); font-size:12px;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .side-bottom :is(.tiny-indicator,.version) {display:none}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .topbar {
+  height:var(--r1-top);padding:0 var(--r1-gutter);background:transparent;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .topbar:after {
+  left:0;right:0;width:auto;height:1px;background:var(--pulse-rule);opacity:.8;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) #breadcrumb {font-size:13px;gap:12px;color:var(--pulse-ink)}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .top-right {gap:12px;padding-right:0}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .r1-command {
+  height:38px;width:clamp(270px,30.6vw,490px);font-size:13px;border:1px solid var(--pulse-rule);
+  box-shadow:none;border-radius:24px;background:rgba(255,255,255,.92);gap:10px;color:var(--pulse-muted);
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .r1-command .r1-shortcut kbd {
+  font-size:11px; background:var(--pulse-surface);box-shadow:none;border:0;padding:4px 6px;border-radius:4px;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) #profile {
+  width:36px;height:36px;font-size:14px;background:var(--pulse-ink);box-shadow:none;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) #profile:after {display:none}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) #top-alert {border:1px solid var(--pulse-rule);border-radius:50%;background:#fff9;width:36px;height:36px}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) #top-alert .r1-icon {width:20px;height:20px}
+/* Titles share a common baseline, scale and rule; original mastheads remain. */
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r1-title-band,.r2-hero,.r3-hero,.r4-hero,.r5-hero,.r6-hero,.r7-hero,.r8-hero) {
+  height:var(--r1-title);padding:20px var(--r1-gutter) 16px;position:relative;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r1-title-band,.r2-hero,.r3-hero,.r4-hero,.r4-dossier-title,.r5-hero,.r6-hero,.r7-hero,.r8-hero) h1 {
+  font-family:inherit;color:var(--pulse-ink);font-size:var(--pulse-heading);font-weight:700;
+  line-height:1.16;letter-spacing:-.045em;margin:0;white-space:normal;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r1-title-band,.r2-hero,.r3-hero,.r4-hero,.r5-hero,.r6-hero,.r7-hero,.r8-hero) p {
+  font-size:var(--pulse-body);font-weight:400;line-height:1.4;letter-spacing:-.015em;
+  color:var(--pulse-ink);margin:8px 0 0;max-width:85%;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r1-title-rule,.r2-rule,.r3-rule,.r4-rule,.r5-title-rule,.r6-title-rule,.r7-title-rule,.r8-title-rule) {
+  display:block;position:static;width:74px;height:3px;background:var(--pulse-crimson);margin-top:18px;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .r1-workspace-body {padding-inline:var(--r1-gutter)}
+/* Semantic controls shared by the different renderers. Never override
+   plot coordinates, hit-test geometry or the live PARALLAX split value. */
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-primary,.r3-primary,.r4-primary,.r6-new-note,.btn.primary) {
+  background:var(--pulse-crimson);color:white;border:1px solid var(--pulse-crimson);border-radius:var(--pulse-radius);
+  min-height:36px;font-size:var(--pulse-control);font-weight:650;
+  transition:background var(--pulse-press),border-color var(--pulse-press),color var(--pulse-press);
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-primary,.r3-primary,.r4-primary,.r6-new-note,.btn.primary):hover:not(:disabled) {background:var(--pulse-crimson-dark);border-color:var(--pulse-crimson-dark)}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-primary,.r3-primary,.r4-primary,.r6-new-note,.btn.primary):disabled {
+  background:#f4f7fc;border-color:#f4f7fc;color:#837b73;opacity:1;cursor:not-allowed;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-filter-button,.r3-outline,.r4-save.labelled,.r6-outline-btn,.btn:not(.primary):not(.text)) {
+  background:var(--pulse-paper);border:1px solid var(--pulse-rule);color:var(--pulse-ink);border-radius:var(--pulse-radius);
+  min-height:36px;font-size:var(--pulse-control);font-weight:600;
+  transition:background var(--pulse-press),color var(--pulse-press),border-color var(--pulse-press);
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-filter-button,.r3-outline,.r4-save.labelled,.r6-outline-btn,.btn:not(.primary):not(.text)):hover:not(:disabled) {background:var(--pulse-surface);border-color:#bcb6ae}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r3-outline.saved,.r4-save.labelled.saved,.r6-outline-btn[aria-pressed="true"],.r2-filter-button.active) {background:var(--pulse-selected);color:var(--pulse-crimson);border-color:var(--pulse-crimson)}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-select,.r2-search,.r3-select select,.r4-select select,.r5-select-wrap select,.r6-select-wrap select,.r6-search,.r7-select-wrap select) {
+  background:rgba(255,255,255,.75);border-color:var(--pulse-rule);border-radius:var(--pulse-radius);color:var(--pulse-ink);
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r3-select select,.r4-select select,.r5-select-wrap select,.r6-select-wrap select,.r7-select-wrap select) {font-size:14px;font-weight:500}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r1-filters,.r5-mode-controls,.r7-mode-controls) {
+  background:var(--pulse-paper);border-color:var(--pulse-rule);border-radius:var(--pulse-radius);
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-module-tabs,.r3-mode,.r4-archive-tabs,.r5-mode-controls,.r7-mode-controls) button.active {
+  background:var(--pulse-crimson);color:white;border-color:var(--pulse-crimson);border-radius:var(--pulse-radius);font-weight:650;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-detail-tabs,.r3-tabs,.r4-dossier-tabs,.r6-tabs) button.active {color:var(--pulse-crimson);font-weight:700}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-record.selected,.r3-row.selected,.r6-doclist button.active,.r7-layer-option.active) {
+  background:var(--pulse-selected);border-radius:var(--pulse-radius);
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r6-doclist button.active,.r7-layer-option.active) {color:var(--pulse-crimson);box-shadow:inset 3px 0 0 var(--pulse-crimson)}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-record,.r3-row,.r6-doclist button,.r7-layer-option) {transition:background var(--pulse-selection),color var(--pulse-selection)}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-compare-tray,.r3-compare-tray) {
+  background:var(--pulse-paper);border:1px solid var(--pulse-rule);border-radius:var(--pulse-radius);box-shadow:0 2px 8px #10152914;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-panel,.r3-panel,.r4-structure-card) {
+  border-color:var(--pulse-rule);background-color:#fff9;border-radius:var(--pulse-radius);box-shadow:none;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r3-initial,.r3-initial-small) {background:var(--pulse-illustrative);color:var(--pulse-muted)}
+body.r3-faculty .r3-network {background-color:var(--pulse-paper)}
+body.r3-faculty .r3-demo {background:var(--pulse-illustrative);color:var(--pulse-muted)}
+/* Evidence hints are styles, not assertions of verification. Existing data,
+   caveats, source credits and links are kept intact. */
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.source-note,.r2-note,.r5-note,.r6-source-note,.r6-qualification,.r7-qualification) {
+  font-family:inherit;color:var(--pulse-muted);font-size:var(--pulse-meta);line-height:1.45;
+}
+.pulse-evidence {display:inline-flex;align-items:center;padding:3px 7px;border-radius:4px;font-size:12px;font-weight:600;line-height:1.35}
+.pulse-evidence[data-state="illustrative"] {background:var(--pulse-illustrative);color:var(--pulse-muted)}
+.pulse-evidence[data-state="source-needed"] {background:var(--pulse-source-needed);color:var(--pulse-source-ink)}
+.pulse-evidence[data-state="verified"] {background:var(--pulse-verified);color:var(--pulse-verified-ink)}
+/* Shared typography hierarchy on the primary modules' content headings. */
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r1-panel-heading h2,.r4-dossier-grid h2,.r4-tab-panel h2,.r6-archive h2,.r6-evidence h2,.r6-my-notes h2,.r7-evidence h3) {
+  font-size:var(--pulse-section);font-weight:700;letter-spacing:-.035em;line-height:1.2;
+}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-panel h3,.r2-detail-content h3,.r3-panel h3,.r3-records h3,.r3-map-topics h3,.r3-tab-panel h3,.r6-reading-section h3,.r7-layer-option strong) {
+  font-size:var(--pulse-record);font-weight:700;letter-spacing:-.025em;
+}
+body.r6-lab .r6-source-note .pulse-evidence {margin-bottom:5px;font-style:normal}
+body.r5-parallax :is(.r5-lens h2,.r5-comparison h2), body.r7-dna :is(.r7-structure h2,.r7-evolution h2) {
+  font-size:var(--pulse-section);font-weight:700;letter-spacing:-.035em;line-height:1.2;
+}
+body.r6-lab #r6-doc-title {font-size:clamp(24px,2vw,32px);font-weight:700;line-height:1.2;letter-spacing:-.035em}
+body.r4-company .r4-dossier-title .r4-rule {margin-top:18px}
+/* Motion: preserve direct manipulation, align animation durations to board. */
+body.r6-lab .r6-folio {transition:transform var(--pulse-panel) var(--pulse-ease),left var(--pulse-panel) var(--pulse-ease),top var(--pulse-panel) var(--pulse-ease),box-shadow var(--pulse-selection)}
+body.r7-dna .r7-plate {transition:bottom var(--pulse-assembly) var(--pulse-ease),transform var(--pulse-assembly) var(--pulse-ease),opacity var(--pulse-panel),filter var(--pulse-selection)}
+body.r7-dna .r7-ground {transition:bottom var(--pulse-assembly) var(--pulse-ease),opacity var(--pulse-panel)}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(button,a,input,select,textarea,[tabindex]):focus-visible {outline:2px solid var(--pulse-focus);outline-offset:3px}
+body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r5-mode-controls,.r7-mode-controls) button:focus-visible {outline-offset:-3px}
+/* Responsive shared frame; existing page-specific stacking remains in place.
+   At desktop, content gutters align to the twelve-column, 20px-gutter board. */
+@media (min-width:1451px) {
+  body.r2-university .r2-layout {grid-template-columns:minmax(0,4.25fr) minmax(0,7.75fr);gap:var(--pulse-s20)}
+  body.r3-faculty .r3-layout {grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+  body.r3-faculty .r3-map-layout {grid-template-columns:minmax(0,8fr) minmax(0,4fr)}
+  body.r5-parallax .r5-perspectives {grid-template-columns:minmax(0,2.5fr) minmax(0,7fr) minmax(0,2.5fr);gap:var(--pulse-s20)}
+  body.r6-lab .r6-columns {grid-template-columns:minmax(0,3.25fr) minmax(0,5.75fr) minmax(0,3fr)}
+  body.r7-dna .r7-columns {grid-template-columns:minmax(0,2.75fr) minmax(0,5.75fr) minmax(0,3.5fr)}
+}
+@media (max-width:1450px) {
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) {--r1-side:192px;--r1-gutter:24px;--pulse-heading:38px;--pulse-section:22px;--pulse-control:14px}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .sidebar {padding-inline:8px}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .navlink {gap:7px;font-size:12.5px;padding-inline:8px 4px}
+}
+@media (max-width:1100px) {
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) {--r1-side:180px;--r1-gutter:20px;--pulse-heading:34px;--pulse-section:21px}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .r1-command {width:clamp(200px,32vw,360px)}
+  body.r1-home .r1-panel-heading h2 {font-size:20px}
+}
+@media (max-width:850px) {
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) {--r1-side:0px;--r1-top:54px;--r1-title:140px;--r1-gutter:18px;--pulse-heading:32px}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .shell {display:block}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .sidebar {display:none;position:fixed;inset:0 auto 0 0;z-index:10;width:240px;height:100dvh;box-shadow:4px 0 20px #0002}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .sidebar.open {display:flex}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .mobile-menu {display:inline-flex}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .r1-command {width:36px;height:36px;padding:0;justify-content:center}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .r1-command>span {display:none}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .topbar {padding-inline:10px var(--r1-gutter)}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .top-right {gap:8px}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) .sidebar .navlink {font-size:14px;min-height:40px}
+}
+@media (max-width:600px) {
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) {--r1-gutter:16px;--pulse-heading:30px;--pulse-section:21px;--r1-title:152px}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r1-title-band,.r2-hero,.r3-hero,.r4-hero,.r5-hero,.r6-hero,.r7-hero,.r8-hero) {
+    height:auto;min-height:var(--r1-title);padding:18px var(--r1-gutter) 16px;
+  }
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r1-title-band,.r2-hero,.r3-hero,.r4-hero,.r5-hero,.r6-hero,.r7-hero,.r8-hero) p {font-size:15px;max-width:100%}
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) :is(.r2-compare-tray,.r3-compare-tray) :is(.r2-primary,.r3-primary) {font-size:12px}
+  body.r1-home .r1-panel-heading h2 {white-space:normal}
+}
+@media(prefers-reduced-motion:reduce) {
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) *,
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) *::before,
+  body:is(.r1-home,.r2-university,.r3-faculty,.r4-company,.r5-parallax,.r6-lab,.r7-dna,.r8-cases) *::after {transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}

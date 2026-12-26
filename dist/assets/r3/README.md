@@ -1,0 +1,1 @@
+R3 Faculty Intelligence approved generated assets. Original artwork generated for PULSE; converted lossily to WebP for delivery without changing its composition. Faculty and theme graph content is drawn independently of the art.

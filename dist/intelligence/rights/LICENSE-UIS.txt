@@ -1,0 +1,4 @@
+UIS-adapted data subset: four rows in uis-sharealike-subset.json and their labelled copies in intelligence/markets.json.
+Source: Adapted from UNESCO Institute for Statistics (UIS), https://databrowser.uis.unesco.org/ via World Bank World Development Indicators. R&D expenditure extracted 2026-12-24; the three Batch 2 rows extracted 2026-12-25. Exact source and terms URLs in the records.
+UIS terms: https://databrowser.uis.unesco.org/terms-and-conditions
+The adapted UIS data are licensed CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/. Adaptation: selection of a common reporting year and three countries, unaltered source values and original educational context. No endorsement implied. Keep attribution, extraction date, licence and row-level separation when redistributing. This does not apply a blanket licence to other datasets or the app.

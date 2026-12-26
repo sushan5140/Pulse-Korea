@@ -1,0 +1,100 @@
+/* Hodu's speech stays in the reading order. */
+#main .hodu-words,#main .paper4 .note-prompt,#main .hint4 p,#hodu-says{
+ position:relative;border-radius:19px;background:#edf3ff;color:#15274f;
+ font:600 1rem/1.46 DM,Arial,sans-serif;letter-spacing:-.012em;text-wrap:pretty
+}
+#main .hodu-words{padding:14px 19px;animation:little-hello .36s var(--curve) both;transform-origin:left bottom}
+#main .hodu-words.bravo{background:#fff3cf;color:#493310}
+#main .hodu-words h2,#hodu-says .talk-heading b{font:800 .87rem/1.25 Manrope,Arial,sans-serif;letter-spacing:-.025em;color:#174bd7;margin:0 0 5px}
+#main .bravo h2{color:#864d00}
+#main .hodu-words:before,#main .note-prompt:before,#main .hint4 p:before,#hodu-says:before{
+ content:"";width:17px;height:17px;position:absolute;background:inherit;transform:rotate(45deg);border-radius:3px;left:-6px;top:37px
+}
+#main .counsel{margin:24px 0 14px;align-items:center;gap:19px}
+#main .counsel .cub{width:clamp(86px,18%,123px)}
+#main .review .reasoning{font-size:1.04rem;color:#3b4863}
+#main .paper4 .note-prompt,#main .hint4 p{background:white;font-size:.966rem;font-weight:500;padding:12px 15px;margin-top:14px}
+#main .paper4 .note-prompt:before{left:auto;right:28px;top:-6px}
+#main .hint4 p{background:#edf3ff;max-width:34em}
+#main .hint4 p:before{left:22px;top:-5px}
+#main .slider-tip{margin-top:14px;font-weight:500;font-size:.98rem;color:#344569}
+#main .slider-tip:not(:empty):before{content:"✦ Hodu  ";font-weight:750;color:#144bd9;white-space:pre}
+#main .slider-tip:empty{display:none}
+#hodu-walk{--cub:78px;position:fixed;top:0;left:0;width:var(--cub);height:var(--cub);z-index:9;pointer-events:none;isolation:isolate;transition:opacity .22s ease;font:500 .95rem/1.42 DM,Arial,sans-serif;color:var(--night)}
+#hodu-walk.resting{visibility:hidden;opacity:0}
+#hodu-walk button{appearance:none;pointer-events:auto;cursor:pointer;border:none;background:none;padding:0;color:inherit;font:inherit;touch-action:manipulation}
+#hodu-walk button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+#hodu-walk .little-hodu{position:absolute;inset:4%;border-radius:48%;transition:transform .28s var(--curve);width:92%;height:92%;display:block}
+#hodu-walk canvas{display:block;width:109%;height:109%;position:absolute;inset:-4.5%;pointer-events:none;max-width:none;filter:drop-shadow(0 2px 1px #0d285026)}
+#hodu-walk .little-hodu span{position:absolute;top:-9%;left:2%;background:#154bfa;color:white;letter-spacing:1px;border-radius:10px 10px 3px 10px;font:700 11px/1 DM,Arial,sans-serif;padding:2px 5px 3px;box-shadow:0 2px 5px #13379428;transition:opacity .18s}
+#hodu-walk.at-left .little-hodu span{left:auto;right:0;border-radius:10px 10px 10px 3px}
+#hodu-walk.running .little-hodu span,#hodu-walk [aria-expanded=true] span{opacity:0}
+#hodu-says{
+ position:absolute;pointer-events:auto;bottom:calc(12% - var(--offset,0px));right:calc(100% + 6px);width:min(256px,calc(100vw - var(--cub) - 24px));
+ padding:13px 16px 15px;background:white;border:1px solid #dce5f7;box-shadow:0 6px 25px #102e6920,0 1px 4px #102e690a;
+ transform-origin:right bottom;animation:little-hello .36s var(--curve) both
+}
+#hodu-says:before{left:auto;right:-8px;top:auto;bottom:20px;border-top:1px solid #dce5f7;border-right:1px solid #dce5f7}
+#hodu-walk.at-left #hodu-says{right:auto;left:calc(100% + 6px);transform-origin:left bottom}
+#hodu-walk.at-left #hodu-says:before{right:auto;left:-8px;transform:rotate(225deg)}
+#hodu-walk.high #hodu-says{top:calc(12% + var(--offset,0px));bottom:auto}
+#hodu-walk.high #hodu-says:before{top:20px;bottom:auto}
+#hodu-says p{margin:3px 0 0;font:500 .958rem/1.43 DM,Arial,sans-serif;color:#152039}
+#hodu-says .talk-heading,#hodu-says .tip-buttons{display:flex;justify-content:space-between;align-items:center;gap:6px}
+#hodu-says .talk-heading b{margin:0}
+#hodu-says .hush{font:400 22px/1 Arial;color:#475978;width:32px;height:32px;margin:-6px -7px -4px 0;border-radius:50%}
+#hodu-says .tip-buttons{margin:11px 0 -5px;flex-wrap:wrap}
+#hodu-says .tip-buttons button{color:#124cde;font-size:.83rem;font-weight:700;padding:7px 0}
+#hodu-says .tip-buttons button.pause{color:#53617a}
+#hodu-says .tip-buttons button:hover{text-decoration:underline}
+#hodu-says:not(.asked) .tip-buttons,#hodu-says[hidden],#hodu-walk button[hidden]{display:none}
+@keyframes little-hello{from{opacity:0;transform:scale(.94) translateY(5px)}to{opacity:1;transform:none}}
+@media(max-width:680px){
+ #main .counsel .cub{width:clamp(60px,18vw,95px)}
+ #main .counsel{gap:12px}
+ #main .hodu-words{font-size:.96rem;padding:12px 14px}
+ #main .hodu-words:before{top:calc(50% - 9px)}
+ #hodu-walk .little-hodu span{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){#hodu-walk,#hodu-walk *,#hodu-says{animation:none!important;transition:none!important}}
+#hodu-walk #hodu-says:before,#hodu-walk.high #hodu-says:before{top:var(--tail);bottom:auto}
+#hodu-walk .little-hodu:focus-visible{outline-offset:-1px}
+#main .intro4{position:relative}
+#main .aside-tip{position:absolute;top:50%;transform:translateY(-50%);padding:13px 16px;width:245px;border-radius:18px;background:#edf3ff;color:#1a3464;font:500 .955rem/1.39 DM,Arial,sans-serif;text-wrap:pretty;letter-spacing:-.012em}
+#main .aside-tip:before{content:"✦ Hodu";color:#194ed7;display:block;font:800 .81rem/1.3 Manrope,Arial,sans-serif;margin-bottom:4px}
+#main .aside-tip:after{content:"";position:absolute;right:-6px;top:calc(50% - 8px);width:16px;height:16px;border-radius:3px;transform:rotate(45deg);background:inherit}
+#hodu-says.asked{width:min(285px,calc(100vw - var(--cub) - 24px))}
+#hodu-says .tip-buttons button{font-size:.81rem}
+@media(max-width:1089px){#main .aside-tip{display:none}}
+@media(max-width:340px){#hodu-says .tip-buttons{gap:0 9px}}
+
+#hodu-walk .little-hodu{
+ cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;
+ -webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;transition:none
+}
+#hodu-walk.carried{z-index:25}
+#hodu-walk.carried .little-hodu{cursor:grabbing}
+#hodu-walk.carried canvas{filter:drop-shadow(0 9px 6px rgb(12 31 70 / .17))}
+#hodu-walk.carried .little-hodu span,#hodu-walk.asleep .little-hodu span{opacity:0}
+#hodu-walk .snooze{position:absolute;pointer-events:none;display:none;right:15%;top:27%;width:30%;height:40%;font:800 calc(var(--cub)*.16)/1 Manrope,Arial,sans-serif;color:#1752d2}
+#hodu-walk.asleep .snooze{display:block}
+#hodu-walk.at-left .snooze{right:4%}
+.snooze b{position:absolute;text-shadow:0 1px 2px white,0 -1px 2px white;animation:nap-breath 3.75s ease-in-out infinite}
+.snooze b:nth-child(2){animation-delay:-1.25s}
+.snooze b:nth-child(3){animation-delay:-2.5s}
+@keyframes nap-breath{
+ 0%{opacity:0;transform:translate(0,0) scale(.62) rotate(-8deg)}
+ 20%{opacity:.91}
+ 65%{opacity:1;transform:translate(65%,-129%) scale(1) rotate(9deg)}
+ 100%{opacity:0;transform:translate(132%,-202%) scale(1.15) rotate(-7deg)}
+}
+#hodu-walk #hodu-says{margin-left:var(--shift,0px);margin-right:calc(-1 * var(--shift,0px))}
+#hodu-walk #hodu-says.stacked:before{left:var(--anchor);right:auto;top:auto;bottom:-8px;transform:rotate(135deg)}
+#hodu-walk.high #hodu-says.stacked:before{top:-8px;bottom:auto;transform:rotate(-45deg)}
+@media(prefers-reduced-motion:reduce){
+ .snooze b:nth-child(2){transform:translate(78%,-85%)}
+ .snooze b:nth-child(3){transform:translate(134%,-175%)}
+}
+.hodu-heart{position:absolute;z-index:5;pointer-events:none;display:block;aspect-ratio:1;line-height:0}
+.hodu-heart svg{display:block;width:100%;height:100%;filter:drop-shadow(0 1px 1px #ae133425)}
+#hodu-walk.loved .little-hodu span{opacity:0}

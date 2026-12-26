@@ -1,0 +1,372 @@
+[
+  {
+    "attribution": "Ember: Ember Yearly Electricity Data | Ember release names CC BY 4.0; credit Ember and linked original sources. Three published comparison values only; no separate licence for provider workbooks or media. | Terms: https://ember-energy.org/data/yearly-electricity-data/; https://creativecommons.org/licenses/by/4.0/",
+    "gate": "GO_attributed_aggregate",
+    "id": "a04-ember-renewable-electricity-share",
+    "terms_urls": [
+      "https://ember-energy.org/data/yearly-electricity-data/",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ]
+  },
+  {
+    "attribution": "The World Bank: Global Findex: Global Findex Database | World Bank’s own Global Findex. Series-specific CC BY 4.0 allows distribution of these three aggregates with database name, source URL and retrieval date. No confidential microdata. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://www.worldbank.org/en/publication/globalfindex/download-data",
+    "gate": "GO_with_attribution",
+    "id": "a04-findex-fin22e",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://www.worldbank.org/en/publication/globalfindex/download-data"
+    ]
+  },
+  {
+    "attribution": "The World Bank: Global Findex: Global Findex Database | World Bank’s own Global Findex. Series-specific CC BY 4.0 allows distribution of these three aggregates with database name, source URL and retrieval date. No confidential microdata. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://www.worldbank.org/en/publication/globalfindex/download-data",
+    "gate": "GO_with_attribution",
+    "id": "a04-findex-fin26b",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://www.worldbank.org/en/publication/globalfindex/download-data"
+    ]
+  },
+  {
+    "attribution": "The World Bank: Global Findex: Global Findex Database | World Bank’s own Global Findex. Series-specific CC BY 4.0 allows distribution of these three aggregates with database name, source URL and retrieval date. No confidential microdata. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://www.worldbank.org/en/publication/globalfindex/download-data",
+    "gate": "GO_with_attribution",
+    "id": "a04-findex-g20-any",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://www.worldbank.org/en/publication/globalfindex/download-data"
+    ]
+  },
+  {
+    "attribution": "United Nations Statistics Division: SDG global database; UNIDO National Accounts Database and ILOSTAT harmonized national labour force surveys (India: PLFS; Republic of Korea: Economically Active Population Survey; United States: Current Population Survey), via UNSD Global SDG Indicators Database | UNIDO data are released under CC BY 4.0; ILOSTAT requires source citation. Include the two series, exact fractions, survey footnotes, attribution and notice that this analytical ratio was calculated by PULSE. No original microdata or survey instrument. | Terms: https://stat.unido.org/terms-and-conditions; https://ilostat.ilo.org/about/dissemination-and-analysis/",
+    "gate": "GO_with_attribution",
+    "id": "a04-sdg-manf-relative-output-worker",
+    "terms_urls": [
+      "https://stat.unido.org/terms-and-conditions",
+      "https://ilostat.ilo.org/about/dissemination-and-analysis/"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | Named FAO database and WDI series permit reuse with CC BY 4.0 attribution and database-specific notices. Cite FAO, full dataset and date, plus World Bank; no endorsement. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://www.fao.org/contact-us/terms/db-terms-of-use/",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-ag-lnd-arbl-ha-pc",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://www.fao.org/contact-us/terms/db-terms-of-use/"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO) | Named FAO database and WDI series permit reuse with CC BY 4.0 attribution and database-specific notices. Cite FAO, full dataset and date, plus World Bank; no endorsement. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://www.fao.org/contact-us/terms/db-terms-of-use/",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-ag-yld-crel-kg",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://www.fao.org/contact-us/terms/db-terms-of-use/"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529 | Named FAO database and WDI series permit reuse with CC BY 4.0 attribution and database-specific notices. Cite FAO, full dataset and date, plus World Bank; no endorsement. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://www.fao.org/contact-us/terms/db-terms-of-use/",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-er-h2o-fwtl-zs",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://www.fao.org/contact-us/terms/db-terms-of-use/"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: Global Findex Database, World Bank (WB), uri: https://www.worldbank.org/en/publication/globalfindex | World Bank’s own Global Findex. Series-specific CC BY 4.0 allows distribution of these three aggregates with database name, source URL and retrieval date. No confidential microdata. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://www.worldbank.org/en/publication/globalfindex/download-data",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-fx-own-totl-zs",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://www.worldbank.org/en/publication/globalfindex/download-data"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: UN Conference on Trade and Development (UNCTAD), uri: http://unctad.org/en/Pages/statistics.aspx | WDI CC BY 4.0 plus United Nations Trade and Development Data Hub attribution; UNCTAD describes its materials as CC BY 3.0 IGO and allows copying/distribution of statistical data with that credit. No logos or endorsement. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://unctadstat.unctad.org/EN/About.html",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-is-shp-good-tu",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://unctadstat.unctad.org/EN/About.html"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: Connecting to Compete - Logistics Performance Index (LPI), World Bank (WB), uri: https://lpi.worldbank.org | WDI indicator-level CC BY 4.0 verified. Credit all producers in indicator metadata and the retrieval date; do not carry the licence over to unrelated original files. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-lp-lpi-ovrl-xq",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB) | The named WDI statistical series explicitly labels its published extract CC BY 4.0. Submit only this small attributed WDI comparison, with national/OECD/WB providers as listed. No blanket rights to redistribute original national, IMF, Eurostat or OECD input files or separately obtained tables; link out for primary inputs. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+    "gate": "GO_attributed_WDI_extract_only",
+    "id": "a04-wdi-ne-con-govt-zs",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB) | The named WDI statistical series explicitly labels its published extract CC BY 4.0. Submit only this small attributed WDI comparison, with national/OECD/WB providers as listed. No blanket rights to redistribute original national, IMF, Eurostat or OECD input files or separately obtained tables; link out for primary inputs. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://www.oecd.org/en/about/terms-conditions.html",
+    "gate": "GO_attributed_WDI_extract_only",
+    "id": "a04-wdi-ne-con-prvt-zs",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://www.oecd.org/en/about/terms-conditions.html"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: World Development Indicators database, World Bank (WB);\nILOSTAT database, International Labour Organization (ILO) | WDI series-specific CC BY 4.0 and ILOSTAT permits reuse with named database, ILOSTAT and URL. Retain survey/modelled labels and do not imply ILO endorsement. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://ilostat.ilo.org/about/dissemination-and-analysis/",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-nv-agr-empl-kd",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://ilostat.ilo.org/about/dissemination-and-analysis/"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB) | The named WDI statistical series explicitly labels its published extract CC BY 4.0. Submit only this small attributed WDI comparison, with national/OECD/WB providers as listed. No blanket rights to redistribute original national, IMF, Eurostat or OECD input files or separately obtained tables; link out for primary inputs. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+    "gate": "GO_attributed_WDI_extract_only",
+    "id": "a04-wdi-nv-ind-manf-kd-zg",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB) | The named WDI statistical series explicitly labels its published extract CC BY 4.0. Submit only this small attributed WDI comparison, with national/OECD/WB providers as listed. No blanket rights to redistribute original national, IMF, Eurostat or OECD input files or separately obtained tables; link out for primary inputs. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+    "gate": "GO_attributed_WDI_extract_only",
+    "id": "a04-wdi-ny-gns-ictr-zs",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-11-19, date published: 2026-11 | WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://databrowser.uis.unesco.org/terms-and-conditions | Adapted from UNESCO Institute for Statistics (UIS), https://databrowser.uis.unesco.org/, extracted 2026-12-25 via World Bank WDI. Adapted UIS content licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/.",
+    "gate": "GO_with_provider_sharealike",
+    "id": "a04-wdi-se-ter-enrr",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://databrowser.uis.unesco.org/terms-and-conditions"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2026-11-19, date published: 2026-11 | WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://databrowser.uis.unesco.org/terms-and-conditions | Adapted from UNESCO Institute for Statistics (UIS), https://databrowser.uis.unesco.org/, extracted 2026-12-25 via World Bank WDI. Adapted UIS content licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/.",
+    "gate": "GO_with_provider_sharealike",
+    "id": "a04-wdi-se-xpd-totl-gd-zs",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://databrowser.uis.unesco.org/terms-and-conditions"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 | WDI series-specific CC BY 4.0 and ILOSTAT permits reuse with named database, ILOSTAT and URL. Retain survey/modelled labels and do not imply ILO endorsement. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://ilostat.ilo.org/about/dissemination-and-analysis/",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-sl-emp-self-zs",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://ilostat.ilo.org/about/dissemination-and-analysis/"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: Staff estimates, World Bank (WB), note: Estimates are based on employment, population, GDP, and PPP data obtained from International Labour Organization, United Nations Population Division, Eurostat, OECD, and World Bank., type: estimates based on external database;\nInternational Labour Organization (ILO);\nUnited Nations (UN), publisher: UN Population Division;\nEurostat (ESTAT);\nOrganisation for Economic Co-operation and Development (OECD);\nWorld Development Indicators database, World Bank (WB) | The named WDI statistical series explicitly labels its published extract CC BY 4.0. Submit only this small attributed WDI comparison, with national/OECD/WB providers as listed. No blanket rights to redistribute original national, IMF, Eurostat or OECD input files or separately obtained tables; link out for primary inputs. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://www.oecd.org/en/about/terms-conditions.html",
+    "gate": "GO_attributed_WDI_extract_only",
+    "id": "a04-wdi-sl-gdp-pcap-em-kd",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://www.oecd.org/en/about/terms-conditions.html"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026 | WDI series-specific CC BY 4.0 and ILOSTAT permits reuse with named database, ILOSTAT and URL. Retain survey/modelled labels and do not imply ILO endorsement. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://ilostat.ilo.org/about/dissemination-and-analysis/",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-sl-tlf-cact-fe-zs",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://ilostat.ilo.org/about/dissemination-and-analysis/"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: World Population Prospects, United Nations (UN), publisher: UN Population Division | WDI series metadata explicitly CC BY 4.0; retain UN DESA Population Division / World Population Prospects credit, edition if known; UN tables are available under CC BY 3.0 IGO. The figures are WDI estimates, not a public licence for other UN assets. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://population.un.org/wpp/assets/Excel%20Files/4_Metadata/WPP2024_Data_Sources.pdf#page=2",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-sp-pop-65up-to-zs",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://population.un.org/wpp/assets/Excel%20Files/4_Metadata/WPP2024_Data_Sources.pdf#page=2"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStaff estimates, World Bank (WB) | WDI series metadata explicitly CC BY 4.0; retain UN DESA Population Division / World Population Prospects credit, edition if known; UN tables are available under CC BY 3.0 IGO. The figures are WDI estimates, not a public licence for other UN assets. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://population.un.org/wpp/assets/Excel%20Files/4_Metadata/WPP2024_Data_Sources.pdf#page=2",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-sp-pop-dpnd-yg",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://population.un.org/wpp/assets/Excel%20Files/4_Metadata/WPP2024_Data_Sources.pdf#page=2"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02 | WDI series metadata is CC BY 4.0; UIS additionally specifies CC BY-SA 4.0, UIS source URL, extraction date, and adaptation notice when appropriate. Display with both credits, and preserve share-alike terms for adaptations rather than relicense UIS data as CC BY only. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://databrowser.uis.unesco.org/terms-and-conditions | Adapted from UNESCO Institute for Statistics (UIS), https://databrowser.uis.unesco.org/, extracted 2026-12-25 via World Bank WDI. Adapted UIS content licensed CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/.",
+    "gate": "GO_with_provider_sharealike",
+    "id": "a04-wdi-sp-pop-scie-rd-p6",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://databrowser.uis.unesco.org/terms-and-conditions"
+    ]
+  },
+  {
+    "attribution": "The World Bank: World Development Indicators: UNCTADstat database, UN Conference on Trade and Development (UNCTAD), uri: http://unctadstat.unctad.org/ReportFolders/reportFolders.aspx | WDI CC BY 4.0 plus United Nations Trade and Development Data Hub attribution; UNCTAD describes its materials as CC BY 3.0 IGO and allows copying/distribution of statistical data with that credit. No logos or endorsement. | Terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets; https://unctadstat.unctad.org/EN/About.html",
+    "gate": "GO_with_attribution",
+    "id": "a04-wdi-tx-val-ictg-zs-un",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://unctadstat.unctad.org/EN/About.html"
+    ]
+  },
+  {
+    "id": "a04-wdi-bx-klt-dinv-wd-gd-zs",
+    "gate": "SOURCE_LINK_ONLY",
+    "attribution": "World Bank WDI / IMF; numerical values withheld. Potential commercial reuse requires prior permission.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://www.imf.org/en/About/copyright-and-terms"
+    ]
+  },
+  {
+    "id": "a04-wdi-fp-cpi-totl-zg",
+    "gate": "SOURCE_LINK_ONLY",
+    "attribution": "World Bank WDI / IMF; numerical values withheld. Potential commercial reuse requires prior permission.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://www.imf.org/en/About/copyright-and-terms"
+    ]
+  },
+  {
+    "id": "a04-wdi-gb-xpd-rsdv-gd-zs",
+    "gate": "GO_with_provider_sharealike",
+    "attribution": "The World Bank: World Development Indicators: Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02. Extracted 2026-12-24 via WDI. | WDI CC BY 4.0 and UIS CC BY-SA 4.0. Adapted from UNESCO Institute for Statistics (UIS), https://databrowser.uis.unesco.org/resources/bulk, extracted 2026-12-24 via World Bank WDI. Selected three countries and common year; source values unchanged. CC BY-SA 4.0.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://data.worldbank.org/indicator/gb.xpd.rsdv.gd.zs",
+      "https://databrowser.uis.unesco.org/terms-and-conditions",
+      "https://creativecommons.org/licenses/by-sa/4.0/"
+    ]
+  },
+  {
+    "id": "a04-wdi-it-net-user-zs",
+    "gate": "SOURCE_LINK_ONLY",
+    "attribution": "World Bank WDI / ITU; numerical values withheld. No provider-specific redistribution clearance established.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+    ]
+  },
+  {
+    "id": "a04-wdi-ne-exp-gnfs-zs",
+    "gate": "GO_attributed_WDI_extract_only",
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB). Extracted 2026-12-24 via WDI. | Indicator-level WDI CC BY 4.0 verified; applies to this three-country WDI extract, not the underlying national databases.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS"
+    ]
+  },
+  {
+    "id": "a04-wdi-ne-gdi-totl-zs",
+    "gate": "GO_attributed_WDI_extract_only",
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB). Extracted 2026-12-24 via WDI. | Indicator-level WDI CC BY 4.0 verified; applies to this three-country WDI extract, not the underlying national databases.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS?lang=en"
+    ]
+  },
+  {
+    "id": "a04-wdi-ne-imp-gnfs-zs",
+    "gate": "GO_attributed_WDI_extract_only",
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB). Extracted 2026-12-24 via WDI. | Indicator-level WDI CC BY 4.0 verified; applies to this three-country WDI extract, not the underlying national databases.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS"
+    ]
+  },
+  {
+    "id": "a04-wdi-nv-ind-manf-zs",
+    "gate": "GO_attributed_WDI_extract_only",
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB). Extracted 2026-12-24 via WDI. | Indicator-level WDI CC BY 4.0 verified; applies to this three-country WDI extract, not the underlying national databases.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://data.worldbank.org/indicator/NV.IND.MANF.ZS?locations=IN"
+    ]
+  },
+  {
+    "id": "a04-wdi-nv-srv-totl-zs",
+    "gate": "GO_attributed_WDI_extract_only",
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB). Extracted 2026-12-24 via WDI. | Indicator-level WDI CC BY 4.0 verified; applies to this three-country WDI extract, not the underlying national databases.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS?lang=en&locations=1W"
+    ]
+  },
+  {
+    "id": "a04-wdi-ny-gdp-mktp-cd",
+    "gate": "GO_attributed_WDI_extract_only",
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB). Extracted 2026-12-24 via WDI. | Indicator-level WDI CC BY 4.0 verified; applies to this three-country WDI extract, not the underlying national databases.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://api.worldbank.org/v2/sources/2/series/NY.GDP.MKTP.CD/metadata?format=json"
+    ]
+  },
+  {
+    "id": "a04-wdi-ny-gdp-mktp-kd-zg",
+    "gate": "GO_attributed_WDI_extract_only",
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB). Extracted 2026-12-24 via WDI. | Indicator-level WDI CC BY 4.0 verified; applies to this three-country WDI extract, not the underlying national databases.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://api.worldbank.org/v2/sources/2/series/NY.GDP.MKTP.KD.ZG/metadata?format=json"
+    ]
+  },
+  {
+    "id": "a04-wdi-ny-gdp-pcap-cd",
+    "gate": "GO_attributed_WDI_extract_only",
+    "attribution": "The World Bank: World Development Indicators: Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB). Extracted 2026-12-24 via WDI. | Indicator-level WDI CC BY 4.0 verified; applies to this three-country WDI extract, not the underlying national databases.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://api.worldbank.org/v2/sources/2/series/NY.GDP.PCAP.CD/metadata?format=json"
+    ]
+  },
+  {
+    "id": "a04-wdi-sl-uem-totl-zs",
+    "gate": "GO_with_attribution",
+    "attribution": "The World Bank: World Development Indicators: ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026. Extracted 2026-12-24 via WDI. | WDI series CC BY 4.0 and ILOSTAT data citation policy; credit ILO modelled estimates database. Observation-level imputation flags not independently checked; do not rank countries or treat figures as national headline rates.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://api.worldbank.org/v2/sources/2/series/SL.UEM.TOTL.ZS/metadata?format=json",
+      "https://ilostat.ilo.org/about/dissemination-and-analysis/"
+    ]
+  },
+  {
+    "id": "a04-wdi-sp-urb-totl-in-zs",
+    "gate": "GO_with_attribution",
+    "attribution": "The World Bank: World Development Indicators: World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division. Extracted 2026-12-24 via WDI. | WDI indicator CC BY 4.0; UN DESA Population Division World Urbanization Prospects 2025 associated data CC BY 3.0 IGO. No endorsement implied.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+      "https://datacatalog.worldbank.org/public-licenses#cc-by",
+      "https://api.worldbank.org/v2/sources/2/series/SP.URB.TOTL.IN.ZS/metadata?format=json",
+      "https://population.un.org/wup/assets/Publications/undesa_pd_2025_faq_wup25.pdf",
+      "https://creativecommons.org/licenses/by/3.0/igo/"
+    ]
+  },
+  {
+    "id": "a04-wdi-tx-val-tech-mf-zs",
+    "gate": "SOURCE_LINK_ONLY",
+    "attribution": "World Bank WDI / UN Comtrade / WITS; numerical values withheld. No provider-specific redistribution clearance established.",
+    "terms_urls": [
+      "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+    ]
+  }
+]

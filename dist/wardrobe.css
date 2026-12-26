@@ -1,0 +1,86 @@
+#nest #dress-hodu{width:40px;height:40px;flex:none;display:grid;place-items:center;position:relative;border-radius:50%;color:#151f39}
+#nest #dress-hodu:hover{background:#edf3ff;color:var(--blue)}
+#dress-hodu.wd-new:after{content:"";position:absolute;width:9px;height:9px;background:#ff6747;border:2px solid white;right:2px;top:1px;border-radius:50%}
+#main .ink .case-outfit button{width:100%;display:flex;align-items:center;text-align:left;gap:10px;color:#485872;font:600 .95rem/1.35 DM,Arial;border-bottom:1px solid #e4e9f2;padding:0 2px 15px;margin:-2px 0 21px}
+#main .case-outfit button b{margin-left:auto;color:#144adc;white-space:nowrap}
+#main .case-outfit button:hover b{text-decoration:underline}
+#main .case-outfit.new-piece button{color:#123888}
+#main .case-outfit svg{width:23px;flex:none}
+#wardrobe{width:min(786px,calc(100vw - 24px));max-width:none;height:fit-content;max-height:calc(100dvh - 32px);margin:auto;inset:0;position:fixed;border:none;background:white;color:#10192d;padding:29px;border-radius:28px;box-shadow:0 17px 80px #09152d29;overflow:auto;overscroll-behavior:contain;font:500 1rem/1.4 DM,Arial,sans-serif;letter-spacing:-.015em;text-align:left}
+#wardrobe[open]{display:block;animation:wd-in .24s cubic-bezier(.2,.75,.3,1) both}
+#wardrobe::backdrop{background:#101b38a1}
+html:has(#wardrobe[open]){overflow:hidden}
+#wardrobe button{font:inherit;color:inherit;cursor:pointer;border:none;background:none;padding:0;letter-spacing:inherit;transition:background .16s,transform .24s var(--curve),box-shadow .18s}
+#wardrobe button:focus-visible{outline:3px solid #1750f9;outline-offset:3px}
+#wardrobe .wd-top,#wardrobe footer,.wd-progress{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#wardrobe .wd-top{align-items:start;margin:0 0 22px}
+#wardrobe h2{font:800 1.84rem/1.18 Manrope,Arial;letter-spacing:-.055em;margin:0}
+#wardrobe .wd-top p{margin:7px 0 0;font-size:1rem;color:#515d76}
+#wardrobe .wd-close{width:36px;height:36px;border-radius:50%;flex:none;background:#f2f5fb;font:400 25px/1 Arial}
+#wardrobe .wd-close:hover{background:#e4ebfa}
+.wd-main{display:grid;grid-template-columns:38% 1fr;gap:20px}
+.wd-stage{isolation:isolate;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;background:#eaf2ff;border-radius:22px;min-width:0}
+.wd-stage:before{content:"";position:absolute;inset:auto -15% -15%;height:37%;border-radius:50%;background:#d9e8ff;z-index:-1}
+.wd-stage svg{position:absolute;width:100%;top:2%;left:0;z-index:-1}
+.wd-stage canvas{display:block;width:94%;height:auto;max-width:280px;aspect-ratio:1}
+.wd-caption{font:800 1rem/1.3 Manrope,Arial;color:#133a89;letter-spacing:-.03em;text-align:center;margin:6px 0 12px}
+.wd-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#wardrobe .wd-grid button{position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:19px 3px 12px;border-radius:17px;background:white;box-shadow:inset 0 0 0 1px #dfe4ee}
+#wardrobe .wd-grid button:hover{background:#f7f9ff;transform:translateY(-2px);box-shadow:inset 0 0 0 1px #9ab6f9}
+#wardrobe .wd-grid button[aria-pressed=true]{background:#eff5ff;box-shadow:inset 0 0 0 2px #1750fa}
+#wardrobe .wd-grid button.wd-locked[aria-pressed=true]{box-shadow:inset 0 0 0 2px #ed9e1d;background:#fff8e5}
+.wd-grid i{position:absolute;top:8px;right:8px;display:grid;place-items:center;color:#67728a;background:#eef1f6;width:21px;height:21px;border-radius:50%}
+.wd-grid i:empty{display:none}
+.wd-grid button:not(.wd-locked) i{color:white;background:#1750f9}
+.wd-grid canvas{width:65%;max-width:78px;aspect-ratio:256/232;margin:6px 0 11px;filter:drop-shadow(0 3px 2px #41240414)}
+.wd-grid span{font:800 .918rem/1.18 Manrope,Arial;letter-spacing:-.04em}
+.wd-grid small{font:600 .83rem/1.3 DM,Arial;color:#2154d3;margin-top:5px}
+.wd-grid .wd-locked small{color:#657189}
+.wd-progress{justify-content:flex-start;margin:20px 0;font-size:.9375rem;color:#4b5873}
+.wd-count{color:#1546c8;white-space:nowrap}
+#wardrobe footer{border-top:1px solid #e2e7f1;padding-top:18px}
+#wardrobe .wd-save{background:#154bfa;color:white;padding:12px 23px;border-radius:26px;font-weight:700}
+#wardrobe .wd-save:hover{background:#103cc8}
+#wardrobe .wd-reset{padding:10px 1px;color:#364969;font-weight:650}
+#wardrobe .wd-reset:disabled{cursor:default;color:#7c8596}
+@keyframes wd-in{from{opacity:0;transform:scale(.98) translateY(7px)}to{opacity:1;transform:none}}
+@media(min-width:901px) and (max-width:1180px){
+ #nest .utilities{gap:4px}#wide-nav{gap:18px;margin-left:0}#nest{gap:9px}
+ #nest .booklink{padding:10px 13px}
+}
+@media(min-width:901px) and (max-width:977px){#nest .booklink span{display:none}}
+@media(max-width:680px){
+ #wardrobe{padding:18px;border-radius:22px;max-height:calc(100dvh - 18px);width:min(470px,calc(100vw - 18px))}
+ #wardrobe h2{font-size:1.42rem}
+ #wardrobe .wd-top{margin:0 0 12px}
+ #wardrobe .wd-top p{font-size:.9rem;line-height:1.3}
+ .wd-main{display:flex;flex-direction:column;gap:11px}
+ .wd-stage{border-radius:16px}
+ .wd-stage canvas{width:clamp(110px,21dvh,182px)}
+ .wd-caption{font-size:.9rem;margin:0 0 7px}
+ .wd-stage svg{width:80%;height:96%;left:10%;transform:scaleX(1.38)}
+ .wd-grid{gap:7px}
+ #wardrobe .wd-grid button{border-radius:13px;padding:10px 2px 7px}
+ .wd-grid canvas{width:51%;max-width:54px;margin:5px 0 3px}
+ .wd-grid i{width:17px;height:17px;top:4px;right:4px}
+ .wd-grid span{font-size:clamp(.77rem,3.55vw,.91rem)}
+ .wd-grid small{font-size:.78rem;margin-top:3px}
+ .wd-progress{gap:8px;font-size:.86rem;margin:12px 0;line-height:1.25}
+ #wardrobe footer{padding-top:11px;font-size:.94rem}
+ #nest #snack-menu{right:-150px}
+ #main .ink .case-outfit button{font-size:.87rem}
+}
+@media(max-width:379px){
+ #nest{gap:1px}
+ #nest #dress-hodu,#nest #command,#nest #menu,#nest #snack-box{width:35px}
+ #nest .booklink{padding:6px}
+ #nest #snack-menu{right:-129px}
+ #wardrobe{padding:13px}
+ .wd-grid span{max-width:80px}
+ .wd-grid{align-items:stretch}
+ #wardrobe .wd-grid button{justify-content:flex-start}
+ .wd-grid small{margin-top:auto}
+}
+@media(prefers-reduced-motion:reduce){#wardrobe[open]{animation:none}#wardrobe button{transition:none}}
+body .cub.dressed-still>canvas,#main .cub.dressed-still>canvas{visibility:visible}
+.cub.dressed-still>img{visibility:hidden}
